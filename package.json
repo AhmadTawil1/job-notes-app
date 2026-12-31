@@ -1,0 +1,30 @@
+{
+  "name": "job-notes-app",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "typecheck": "tsc --noEmit",
+    "test": "node --test --experimental-strip-types tests/*.test.ts",
+    "check": "npm run typecheck && npm test",
+    "compare": "node --experimental-strip-types --env-file=.env.local scripts/compare.ts"
+  },
+  "dependencies": {
+    "@fontsource/assistant": "^5",
+    "@fontsource/inter-tight": "^5",
+    "@fontsource/tajawal": "^5",
+    "next": "16.5.3",
+    "react": "19.3.0",
+    "react-dom": "19.3.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^22",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "typescript": "^5"
+  },
+  "engines": { "node": ">=22" }
+}
