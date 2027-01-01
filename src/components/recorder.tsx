@@ -74,6 +74,8 @@ export function Recorder({ lang }: { lang: Lang }) {
       }
       try {
         const response = await fetch("/api/note", { method: "POST", headers: { "content-type": "audio/wav" }, body: wav });
+        // The Vercel firewall answers 429 with a web page, not with our JSON.
+        if (response.status === 429) return settle(() => fail("limit"));
         const body = (await response.json()) as NoteResponse;
         return settle(() => {
           if (!body.ok) return fail(body.code);
