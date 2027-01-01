@@ -113,7 +113,7 @@ export function buildScene(spec: Spec, yawDeg: number, p: Progress, words: { cm:
     if (p.second > 0) {
       const c = P(sx, 0, z0), e = P(sx, 0, z1);
       o.dims += dim(c, e, 20 * s, 0);
-      o.labels.push({ x: (c[0] + e[0]) / 2 + 66 * s, y: (c[1] + e[1]) / 2 + 8, text: cm(spec.width * p.second) });
+      o.labels.push({ x: (c[0] + e[0]) / 2 + 82 * s, y: (c[1] + e[1]) / 2 + 8, text: cm(spec.width * p.second) });
     }
   }
 
@@ -141,7 +141,7 @@ export function buildScene(spec: Spec, yawDeg: number, p: Progress, words: { cm:
     if (p.second > 0) {
       const xs = s > 0 ? x0 : x1, c = P(xs, 0, 0), e = P(xs, H, 0);
       o.dims += dim(c, e, -22 * s, 0);
-      o.labels.push({ x: c[0] - 76 * s, y: (c[1] + e[1]) / 2 + 8, text: cm(spec.width * p.second) });
+      o.labels.push({ x: c[0] - 92 * s, y: (c[1] + e[1]) / 2 + 8, text: cm(spec.width * p.second) });
     }
   }
   if (spec.kind !== "room" && spec.count > 1 && p.second >= 1) o.labels.push({ x: 90, y: 40, text: `×${spec.count}` });
